@@ -1,0 +1,34 @@
+name: google_sheets_app
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  googleapis: ^11.0.0
+  googleapis_auth: ^1.4.0
+  intl: ^0.18.1
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/google_service_account.json
+  # fonts:
+  #   - family: TiroBangla
+  #     fonts:
+  #       - asset: fonts/TiroBangla-Regular.ttf
+  #       - asset: fonts/TiroBangla-Italic.ttf
+  #         style: italic
+
+
